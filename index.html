@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe7">
+  <meta name="description" content="Brew Coco helps independent cafés get noticed, bring people through the door, and turn first visits into regulars.">
+  <title>Brew Coco — Café growth, with a little more soul</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--cream:#f4efe7;--paper:#fffdf8;--ink:#292820;--muted:#777367;--olive:#69714b;--orange:#cf693e;--line:#dfd8ca;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--max:1220px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 56px));margin:auto}.eyebrow{display:flex;gap:10px;align-items:center;color:var(--olive);font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:1px;background:currentColor}.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.045em} .pill{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:99px;padding:15px 22px;background:var(--olive);color:white;font-size:13px;font-weight:700;transition:.2s ease}.pill:hover{background:var(--ink);transform:translateY(-2px)}.pill .arrow{font-size:17px;font-weight:400}
+    header{height:84px;display:flex;align-items:center;border-bottom:1px solid rgba(41,40,32,.1)}.nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font:600 22px var(--serif);letter-spacing:-.04em}.brand-mark{width:33px;height:33px;display:grid;place-items:center;border:1px solid var(--olive);border-radius:50%;color:var(--olive);font:18px var(--serif);font-style:italic}.navlinks{display:flex;gap:34px;align-items:center;color:#5e5a50;font-size:13px}.navlinks a:hover{color:var(--orange)}.nav .pill{padding:12px 17px;background:var(--ink)}.menu-toggle{display:none;background:transparent;border:0;font-size:24px;color:var(--ink)}
+    .hero{padding:64px 0 84px}.hero-grid{display:grid;grid-template-columns:1fr .92fr;gap:60px;align-items:center}.hero-copy{padding:20px 0 0}.hero h1{max-width:610px;margin:22px 0 24px;font:500 clamp(54px,6.3vw,84px)/.98 var(--serif);letter-spacing:-.065em}.hero h1 em{font-weight:500;color:var(--olive)}.hero-lede{max-width:450px;color:#716e63;font-size:16px;line-height:1.8;margin:0 0 30px}.hero-actions{display:flex;align-items:center;gap:22px}.text-link{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700}.text-link span{font-size:18px;color:var(--orange)}.hero-note{display:flex;gap:12px;align-items:center;margin-top:46px;color:var(--muted);font-size:12px}.dots{display:flex}.dots i{display:block;width:25px;height:25px;margin-left:-6px;border:2px solid var(--cream);border-radius:50%;background:#d5aa84}.dots i:nth-child(2){background:#839075}.dots i:nth-child(3){background:#b96c48}.dots i:nth-child(4){background:#dfc89b}.hero-photo{position:relative;padding:0 16px 18px 0}.hero-photo:before{content:"";position:absolute;z-index:-1;right:0;bottom:0;width:72%;height:70%;background:#d8d1bf;border-radius:48% 48% 14px 14px}.hero-photo img{display:block;width:100%;height:550px;object-fit:cover;border-radius:48% 48% 10px 10px;filter:saturate(.88)}.stamp{position:absolute;left:-29px;bottom:47px;width:118px;height:118px;border:1px solid rgba(255,253,248,.75);outline:1px solid rgba(255,253,248,.4);outline-offset:5px;border-radius:50%;background:var(--orange);display:grid;place-items:center;text-align:center;color:white;font:italic 17px/1.2 var(--serif);transform:rotate(-9deg)}.stamp small{display:block;font:700 9px var(--sans);letter-spacing:.13em;text-transform:uppercase}
+    .ticker{background:var(--olive);color:#f8f4e9;overflow:hidden}.ticker-inner{display:flex;justify-content:center;align-items:center;gap:30px;padding:17px 12px;white-space:nowrap;font:italic 17px var(--serif)}.ticker b{font:12px var(--sans);color:#e2ae79}
+    section{padding:100px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:42px}.section-head h2{max-width:610px;margin:13px 0 0;font:500 clamp(40px,5vw,62px)/1.04 var(--serif);letter-spacing:-.055em}.section-head p{max-width:365px;margin:0 0 4px;color:var(--muted);font-size:14px;line-height:1.8}.services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.service{min-height:230px;padding:28px 29px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s}.service:hover{background:#f8f4ed}.service-top{display:flex;justify-content:space-between;align-items:center;color:var(--olive)}.service-num{font:italic 16px var(--serif)}.service-icon{font-size:23px}.service h3{margin:30px 0 10px;font:500 25px var(--serif);letter-spacing:-.03em}.service p{max-width:300px;margin:0;color:var(--muted);font-size:13px;line-height:1.8}
+    .belief-grid{display:grid;grid-template-columns:.9fr 1fr;gap:12%;align-items:center}.belief-photo{position:relative}.belief-photo img{width:100%;height:480px;object-fit:cover;border-radius:8px}.photo-caption{position:absolute;left:18px;bottom:18px;padding:10px 14px;border-radius:99px;background:var(--paper);font-size:11px;font-weight:700}.belief-copy h2{margin:14px 0 20px;font:500 clamp(42px,5vw,64px)/1.02 var(--serif);letter-spacing:-.06em}.belief-copy>p{max-width:460px;color:var(--muted);font-size:14px;line-height:1.9}.belief-list{display:grid;grid-template-columns:1fr 1fr;gap:21px 24px;margin-top:35px}.belief-item{border-top:1px solid var(--line);padding-top:12px;font-weight:700;font-size:13px}.belief-item span{display:block;color:var(--muted);font-weight:400;font-size:12px;margin-top:4px}
+    .work{background:#e8e2d6}.work .section-head{margin-bottom:34px}.work-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.work-card{position:relative;overflow:hidden;border-radius:7px;background:#d4cabc;min-height:310px}.work-card:nth-child(1){grid-column:span 5}.work-card:nth-child(2){grid-column:span 4}.work-card:nth-child(3){grid-column:span 3}.work-card img{width:100%;height:100%;min-height:310px;object-fit:cover;display:block;transition:transform .45s}.work-card:hover img{transform:scale(1.04)}.work-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(26,25,20,.7))}.work-label{position:absolute;z-index:1;left:20px;bottom:18px;color:white}.work-label small{display:block;margin-bottom:4px;color:#e8c89f;font-size:10px;text-transform:uppercase;letter-spacing:.14em}.work-label strong{font:500 23px var(--serif)}.work-note{margin:22px 0 0;color:#716e63;font-size:11px}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid var(--line)}.step{padding:22px 24px 0 0}.step-num{color:var(--orange);font:italic 18px var(--serif)}.step h3{margin:17px 0 9px;font:500 23px var(--serif)}.step p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}.step:not(:last-child){border-right:1px solid var(--line);margin-right:24px}
+    .cta{padding:78px 0;background:var(--ink);color:var(--paper);text-align:center}.cta .eyebrow{justify-content:center;color:#d4ad7a}.cta h2{max-width:750px;margin:17px auto 20px;font:500 clamp(44px,6vw,72px)/1.02 var(--serif);letter-spacing:-.055em}.cta p{max-width:510px;margin:0 auto 28px;color:#c4c0b5;font-size:14px}.cta .pill{background:#d27a4e}.cta .pill:hover{background:var(--olive)}footer{padding:27px 0;background:#211f19;color:#c6c1b4;font-size:11px}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{font:600 19px var(--serif);color:var(--paper)}.footer-links{display:flex;gap:22px}.footer-links a:hover{color:#fff}
+    @media(max-width:850px){.hero-grid{gap:32px}.hero-photo img{height:455px}.service-grid{grid-template-columns:repeat(2,1fr)}.belief-grid{gap:7%}.belief-photo img{height:420px}.work-card:nth-child(1){grid-column:span 6}.work-card:nth-child(2){grid-column:span 6}.work-card:nth-child(3){grid-column:span 12;min-height:280px}.work-card:nth-child(3) img{min-height:280px}}
+    @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 36px))}header{height:70px}.navlinks{display:none;position:absolute;z-index:5;top:69px;left:0;right:0;padding:20px 22px 25px;background:var(--cream);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:16px}.navlinks.open{display:flex}.navlinks .pill{align-self:flex-start}.menu-toggle{display:block}.nav>.pill{display:none}.hero{padding:39px 0 59px}.hero-grid{grid-template-columns:1fr;gap:34px}.hero-copy{padding:0}.hero h1{font-size:59px}.hero-lede{font-size:15px}.hero-note{margin-top:31px}.hero-photo{margin-left:13px}.hero-photo img{height:410px}.stamp{width:94px;height:94px;font-size:14px;left:-18px;bottom:33px}.ticker-inner{justify-content:flex-start;gap:18px;padding:15px 18px;font-size:15px}section{padding:72px 0}.section-head{display:block;margin-bottom:30px}.section-head p{margin-top:15px}.section-head h2{font-size:46px}.service-grid{grid-template-columns:1fr}.service{min-height:auto;padding:23px}.service h3{margin-top:21px}.belief-grid{grid-template-columns:1fr;gap:30px}.belief-photo img{height:360px}.belief-copy h2{font-size:47px}.belief-list{gap:17px}.work-grid{grid-template-columns:1fr}.work-card,.work-card:nth-child(n){grid-column:auto;min-height:280px}.work-card img,.work-card:nth-child(n) img{min-height:280px}.process-grid{grid-template-columns:1fr 1fr;row-gap:25px}.step{padding-right:15px}.step:not(:last-child){margin-right:15px}.step:nth-child(2){border-right:0;margin-right:0}.cta{padding:65px 0}.cta h2{font-size:49px}.footer-row{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap;gap:14px 20px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+    /* Finishing details: a more tactile, editorial café identity. */
+    .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 76% 38%,rgba(218,204,177,.35),transparent 38%)}
+    .hero-copy{position:relative;z-index:1}
+    .hero h1{max-width:650px;font-size:clamp(64px,7.1vw,94px);line-height:.94}
+    .hero h1 em{position:relative;white-space:nowrap}
+    .hero h1 em:after{content:"";position:absolute;left:2px;right:1px;bottom:-7px;height:9px;border-top:2px solid var(--orange);border-radius:50%;transform:rotate(-2deg)}
+    .hero-photo{isolation:isolate;padding:0 23px 25px 0}
+    .hero-photo:before{width:75%;height:78%;background:#d2d6c3;border-radius:55% 45% 14px 14px}
+    .hero-photo img{height:610px;box-shadow:0 22px 55px rgba(48,39,26,.14);border-radius:49% 49% 12px 12px;object-position:center 48%}
+    .stamp{left:-33px;bottom:55px;width:128px;height:128px;border:7px solid var(--cream);outline:1px solid rgba(41,40,32,.16);outline-offset:3px;box-shadow:0 12px 26px rgba(46,37,25,.18)}
+    .hero-note{font-weight:600;color:#625f54}
+    .service-grid{gap:13px;border:0}
+    .service{position:relative;overflow:hidden;border:1px solid #e3ddcf;border-radius:9px;background:#f8f5ee;min-height:215px;box-shadow:0 5px 16px rgba(42,39,30,.025)}
+    .service:after{content:"";position:absolute;width:75px;height:75px;right:-29px;bottom:-32px;border:1px solid rgba(105,113,75,.2);border-radius:50%;transition:transform .35s}
+    .service:hover{background:#f2eee4;box-shadow:0 15px 25px rgba(42,39,30,.08);transform:translateY(-4px)}
+    .service:hover:after{transform:scale(1.45)}
+    .service h3{font-size:27px}
+    .service:nth-child(2n) .service-icon{color:var(--orange)}
+    .belief-photo img{border-radius:10px 90px 10px 10px;box-shadow:14px 14px 0 #e3ddcf}
+    .work-card{border-radius:10px;box-shadow:0 12px 28px rgba(46,38,28,.1)}
+    .work-card:after{inset:20% 0 0}
+    .work-label strong{font-size:25px}
+    .process-grid{gap:0}
+    .step{position:relative}
+    .step-num{display:inline-grid;place-items:center;width:40px;height:40px;border:1px solid #d8cbb8;border-radius:50%;background:#faf7f0}
+    .step h3{font-size:25px}
+    .cta{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 120%,#494739 0,transparent 55%),var(--ink)}
+    .cta:before,.cta:after{content:"✳";position:absolute;color:rgba(223,202,161,.11);font-size:150px;line-height:1}
+    .cta:before{left:7%;top:12%;transform:rotate(-18deg)}
+    .cta:after{right:8%;bottom:-28px;font-size:190px;transform:rotate(18deg)}
+    .cta .wrap{position:relative;z-index:1}
+    .cta h2{max-width:800px}
+    .work{overflow:hidden;padding:96px 0 86px;background:#e8e2d6}
+    .work .section-head{align-items:end;margin-bottom:32px}
+    .work .section-head h2{max-width:690px;font-size:clamp(44px,5.3vw,66px)}
+    .work .section-head p{max-width:310px;padding-bottom:5px}
+    .work-window{position:relative;width:100%;overflow:hidden;padding:5px 0 18px}
+    .work-window:before,.work-window:after{content:"";position:absolute;z-index:2;top:0;bottom:0;width:8vw;pointer-events:none}
+    .work-window:before{left:0;background:linear-gradient(90deg,#e8e2d6,transparent)}
+    .work-window:after{right:0;background:linear-gradient(270deg,#e8e2d6,transparent)}
+    .work-track{display:flex;width:max-content;animation:gallery-drift 52s linear infinite;will-change:transform}
+    .work-group{display:flex;align-items:stretch;gap:18px;padding-right:18px}
+    .work-card,.work-card:nth-child(n){position:relative;display:block;flex:0 0 330px;grid-column:auto;min-height:0;height:400px;overflow:hidden;border-radius:12px;background:#827762;box-shadow:0 14px 34px rgba(46,38,28,.12)}
+    .work-card:nth-child(even){height:360px;margin-top:20px}
+    .work-card img,.work-card:nth-child(n) img{display:block;width:100%;height:100%;min-height:0;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .45s;filter:saturate(.88)}
+    .work-card:hover img{transform:scale(1.07);filter:saturate(1.03)}
+    .work-card:after{inset:35% 0 0;background:linear-gradient(180deg,transparent 0%,rgba(20,19,15,.15) 38%,rgba(20,19,15,.82) 100%)}
+    .work-label{left:22px;right:18px;bottom:20px}
+    .work-label small{display:inline-flex;align-items:center;gap:7px;margin-bottom:8px;color:#f4c798;font-size:9px;letter-spacing:.16em}
+    .work-label small:before{content:"";width:15px;height:1px;background:currentColor}
+    .work-label strong{display:block;font:500 25px/1.08 var(--serif);letter-spacing:-.025em}
+    .work-card .work-index{position:absolute;z-index:1;top:15px;left:15px;display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(255,255,255,.55);border-radius:50%;color:white;font-size:10px;backdrop-filter:blur(8px)}
+    .work-window:hover .work-track,.work-window:focus-within .work-track{animation-play-state:paused}
+    @keyframes gallery-drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    .work-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:8px;color:#716e63;font-size:11px}
+    .work-footer .scroll-cue{display:inline-flex;align-items:center;gap:9px;color:var(--olive);font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    .scroll-cue i{display:grid;place-items:center;width:24px;height:24px;border:1px solid #c5c2ad;border-radius:50%;font-style:normal;font-size:15px;animation:cue-nudge 1.8s ease-in-out infinite}
+    @keyframes cue-nudge{50%{transform:translateX(4px)}}
+    @media(prefers-reduced-motion:reduce){.work-track{animation:none}.scroll-cue i{animation:none}}
+    @media(max-width:620px){.work{padding:72px 0 64px}.work .section-head h2{font-size:47px}.work-window:before,.work-window:after{width:24px}.work-group{gap:13px;padding-right:13px}.work-card,.work-card:nth-child(n){flex-basis:275px;height:350px}.work-card:nth-child(even){height:325px;margin-top:17px}.work-footer{align-items:flex-start;flex-direction:column;gap:10px}.work-label{left:18px;bottom:17px}.work-label strong{font-size:23px}}
+    .ticker-inner{justify-content:flex-start;overflow:hidden;padding:16px 0}
+    .ticker-track{display:flex;width:max-content;animation:message-drift 28s linear infinite;will-change:transform}
+    .ticker-group{display:flex;align-items:center;justify-content:space-around;gap:30px;padding:0 15px;white-space:nowrap}
+    .ticker:hover .ticker-track{animation-play-state:paused}
+    @keyframes message-drift{to{transform:translateX(-50%)}}
+    .belief-photo{transition:transform .35s ease}
+    .belief-photo:hover{transform:translateY(-5px)}
+    .photo-caption{animation:badge-bob 4.5s ease-in-out infinite}
+    @keyframes badge-bob{50%{transform:translateY(-5px)}}
+    .cta:before{animation:star-float 10s ease-in-out infinite alternate}
+    .cta:after{animation:star-float 12s ease-in-out -3s infinite alternate-reverse}
+    @keyframes star-float{to{transform:translateY(-16px) rotate(6deg)}}
+    .motion-ready [data-reveal]{opacity:0;transform:translateY(24px);transition:opacity .72s ease,transform .72s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms)}
+    .motion-ready [data-reveal="left"]{transform:translateX(-28px)}
+    .motion-ready [data-reveal="right"]{transform:translateX(28px)}
+    .motion-ready [data-reveal].is-visible{opacity:1;transform:translate(0,0)}
+    @media(prefers-reduced-motion:reduce){.ticker-track,.photo-caption,.cta:before,.cta:after{animation:none}.motion-ready [data-reveal],.motion-ready [data-reveal="left"],.motion-ready [data-reveal="right"]{opacity:1;transform:none;transition:none}}
+    .services{position:relative;isolation:isolate;overflow:hidden}
+    .services:after{content:"";position:absolute;z-index:-1;right:-150px;top:10%;width:340px;height:340px;border:1px solid rgba(105,113,75,.11);border-radius:50%;box-shadow:0 0 0 28px rgba(105,113,75,.025),0 0 0 62px rgba(105,113,75,.02)}
+    .service{min-height:225px;transition:background .3s,box-shadow .3s,transform .3s,border-color .3s}
+    .service:before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--olive),#c9a36d,var(--orange));transform:scaleX(0);transform-origin:left;transition:transform .42s cubic-bezier(.2,.7,.2,1)}
+    .service:hover{border-color:#cec5b2}
+    .service:hover:before{transform:scaleX(1)}
+    .service-top .service-icon{width:44px;height:44px;display:grid;place-items:center;border:1px solid #e4ddcf;border-radius:50%;background:#f0ece2;font-size:19px;transition:transform .35s,background .35s,color .35s}
+    .service:hover .service-icon{transform:rotate(-12deg) scale(1.08);background:var(--olive);color:white}
+    .service:nth-child(2n):hover .service-icon{background:var(--orange)}
+    .service-num{font-size:17px}
+    .service h3{max-width:270px;margin-top:24px}
+    .process-grid{position:relative;border-top:0;padding-top:13px}
+    .process-grid:before{content:"";position:absolute;top:33px;left:20px;right:20px;height:1px;background:linear-gradient(90deg,#d9d0bf,#d9d0bf)}
+    .process-grid:after{content:"";position:absolute;top:29px;left:20px;width:10px;height:9px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px rgba(207,105,62,.12);animation:process-travel 11s ease-in-out infinite alternate}
+    @keyframes process-travel{to{left:calc(100% - 30px)}}
+    .step{padding-top:0}
+    .step-num{position:relative;z-index:1;width:42px;height:42px;border-color:#d5c8b3;box-shadow:0 0 0 7px var(--cream);transition:background .25s,color .25s,transform .25s}
+    .step:hover .step-num{transform:scale(1.1);background:var(--orange);color:white}
+    .step h3{margin-top:17px}
+    .cta .pill{box-shadow:0 7px 0 #995033,0 13px 28px rgba(0,0,0,.2);transition:transform .2s,box-shadow .2s,background .2s}
+    .cta .pill:hover{transform:translateY(2px);box-shadow:0 4px 0 #52603c,0 8px 20px rgba(0,0,0,.18)}
+    @media(prefers-reduced-motion:reduce){.process-grid:after{animation:none}}
+    @media(max-width:620px){.services:after{right:-250px;top:34%;width:300px;height:300px}.service{min-height:0}.process-grid{padding-top:0}.process-grid:before,.process-grid:after{display:none}.step-num{box-shadow:0 0 0 5px var(--cream)}}
+    @media(max-width:850px){.hero h1{font-size:clamp(58px,7.4vw,78px)}.hero-photo img{height:500px}}
+    @media(max-width:620px){.hero{background:radial-gradient(ellipse at 70% 70%,rgba(218,204,177,.26),transparent 48%)}.hero h1{font-size:59px;line-height:.98}.hero h1 em{white-space:normal}.hero-photo{padding-right:13px}.hero-photo img{height:420px}.stamp{left:-23px;bottom:31px;width:102px;height:102px}.service{border-radius:8px}.belief-photo img{border-top-right-radius:65px}.cta:before{left:-36px;top:8%;font-size:100px}.cta:after{right:-40px;font-size:130px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Brew Coco home"><span class="brand-mark">b</span> brew coco</a>
+      <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+        <a href="#approach">Our approach</a><a href="#services">What we do</a><a href="#work">The good stuff</a>
+        <a class="pill" href="#contact">Let’s talk <span class="arrow">↗</span></a>
+      </nav>
+      <a class="pill" href="#contact">Let’s talk <span class="arrow">↗</span></a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">A little more love for local cafés</div>
+          <h1 class="serif">Good coffee deserves a <em>bigger crowd.</em></h1>
+          <p class="hero-lede">We help independent cafés get noticed, bring more people through the door, and turn first visits into familiar faces.</p>
+          <div class="hero-actions"><a class="pill" href="#contact">Let’s grow together <span class="arrow">↗</span></a><a class="text-link" href="#services">See what we do <span>↓</span></a></div>
+          <div class="hero-note"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Made for café people, by café people.</span></div>
+        </div>
+        <div class="hero-photo"><img src="images/foodshoot.webp" alt="A café creator photographing a fresh coffee and dessert" fetchpriority="high"><div class="stamp"><div><small>your next</small>regular<br>starts here</div></div></div>
+      </div>
+    </section>
+    <div class="ticker" aria-label="We help cafés be discovered, remembered, and revisited"><div class="ticker-inner"><div class="ticker-track"><div class="ticker-group"><span>Get discovered</span><b>✳</b><span>Be remembered</span><b>✳</b><span>Bring them back</span><b>✳</b><span>Make it a ritual</span><b>✳</b></div><div class="ticker-group" aria-hidden="true"><span>Get discovered</span><b>✳</b><span>Be remembered</span><b>✳</b><span>Bring them back</span><b>✳</b><span>Make it a ritual</span><b>✳</b></div></div></div></div>
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-head" data-reveal><div><div class="eyebrow">Small team, full toolkit</div><h2 class="serif">Everything your café needs to grow.</h2></div><p>Thoughtful marketing from the first scroll to the next coffee run. Pick a place to start, or let’s shape a plan together.</p></div>
+        <div class="service-grid">
+          <article class="service" data-reveal style="--reveal-delay:0ms"><div class="service-top"><span class="service-num">01</span><span class="service-icon">✳</span></div><h3>Social that feels like you</h3><p>A warm, consistent presence that gives people a reason to follow, visit, and share.</p></article>
+          <article class="service" data-reveal style="--reveal-delay:80ms"><div class="service-top"><span class="service-num">02</span><span class="service-icon">◌</span></div><h3>Content worth a pause</h3><p>Fresh photography, reels, and campaign ideas made around your menu and your place.</p></article>
+          <article class="service" data-reveal style="--reveal-delay:160ms"><div class="service-top"><span class="service-num">03</span><span class="service-icon">↗</span></div><h3>Ads with a purpose</h3><p>Smart, focused campaigns that help turn local attention into visits and orders.</p></article>
+          <article class="service" data-reveal style="--reveal-delay:0ms"><div class="service-top"><span class="service-num">04</span><span class="service-icon">⌖</span></div><h3>Show up nearby</h3><p>Local search and Google profile care, so your next regular can find you easily.</p></article>
+          <article class="service" data-reveal style="--reveal-delay:80ms"><div class="service-top"><span class="service-num">05</span><span class="service-icon">✦</span></div><h3>A brand with a point of view</h3><p>Clear positioning and a distinctive identity people recognize and remember.</p></article>
+          <article class="service" data-reveal style="--reveal-delay:160ms"><div class="service-top"><span class="service-num">06</span><span class="service-icon">♡</span></div><h3>A plan that fits</h3><p>Practical guidance that brings your story, channels, and business goals together.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="approach">
+      <div class="wrap belief-grid">
+        <div class="belief-photo" data-reveal="left"><img src="images/creative.webp" alt="A barista creating a latte in a welcoming neighborhood café" loading="lazy"><span class="photo-caption">The little details make the place.</span></div>
+        <div class="belief-copy" data-reveal="right"><div class="eyebrow">We speak café</div><h2 class="serif">The best marketing feels like walking in.</h2><p>It’s the smell of something good, the person who remembers your order, the corner table you always choose. We find what makes your café yours, then help more people feel it.</p><p>Every idea starts with your place, your people, and the kind of growth that matters to you.</p><div class="belief-list"><div class="belief-item">Café-first thinking<span>We know the rhythm of a service.</span></div><div class="belief-item">Made with care<span>Good creative has a point of view.</span></div><div class="belief-item">Clear next steps<span>Simple plans you can act on.</span></div><div class="belief-item">Built for regulars<span>Grow relationships, not just reach.</span></div></div></div>
+      </div>
+    </section>
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="section-head" data-reveal><div><div class="eyebrow">A taste of the possibilities</div><h2 class="serif">Little moments.<br>Big reasons to visit.</h2></div><p>Every café has its own kind of magic. We turn yours into stories people want to follow, share, and come back for.</p></div>
+      </div>
+      <div class="work-window" aria-label="A continuously moving gallery of café marketing ideas">
+        <div class="work-track">
+          <div class="work-group">
+            <article class="work-card"><img src="images/seasonalmenu.webp" alt="Seasonal menu creative in a cozy café" loading="lazy"><span class="work-index">01</span><div class="work-label"><small>Seasonal stories</small><strong>A menu with a moment</strong></div></article>
+            <article class="work-card"><img src="images/social.webp" alt="Coffee shop social content and campaign planning" loading="lazy"><span class="work-index">02</span><div class="work-label"><small>Social media</small><strong>Made to be shared</strong></div></article>
+            <article class="work-card"><img src="images/booktable.webp" alt="A polished online table booking experience for a café" loading="lazy"><span class="work-index">03</span><div class="work-label"><small>Digital experience</small><strong>Make it easy to drop by</strong></div></article>
+            <article class="work-card"><img src="images/campaign-wom.webp" alt="Friends enjoying coffee together at a neighborhood café" loading="lazy"><span class="work-index">04</span><div class="work-label"><small>Community campaigns</small><strong>Good coffee brings us together</strong></div></article>
+            <article class="work-card"><img src="images/creative.webp" alt="A behind-the-scenes café content shoot" loading="lazy"><span class="work-index">05</span><div class="work-label"><small>Content creation</small><strong>Made with a little heart</strong></div></article>
+          </div>
+          <div class="work-group" aria-hidden="true">
+            <article class="work-card"><img src="images/seasonalmenu.webp" alt="" loading="lazy"><span class="work-index">01</span><div class="work-label"><small>Seasonal stories</small><strong>A menu with a moment</strong></div></article>
+            <article class="work-card"><img src="images/social.webp" alt="" loading="lazy"><span class="work-index">02</span><div class="work-label"><small>Social media</small><strong>Made to be shared</strong></div></article>
+            <article class="work-card"><img src="images/booktable.webp" alt="" loading="lazy"><span class="work-index">03</span><div class="work-label"><small>Digital experience</small><strong>Make it easy to drop by</strong></div></article>
+            <article class="work-card"><img src="images/campaign-wom.webp" alt="" loading="lazy"><span class="work-index">04</span><div class="work-label"><small>Community campaigns</small><strong>Good coffee brings us together</strong></div></article>
+            <article class="work-card"><img src="images/creative.webp" alt="" loading="lazy"><span class="work-index">05</span><div class="work-label"><small>Content creation</small><strong>Made with a little heart</strong></div></article>
+          </div>
+        </div>
+      </div>
+      <div class="wrap work-footer"><span>A glimpse at the kinds of creative we can make for your café.</span><span class="scroll-cue">A little inspiration on repeat <i>→</i></span></div>
+    </section>
+    <section>
+      <div class="wrap">
+        <div class="eyebrow" data-reveal>Good work starts with a good chat</div><div class="section-head" data-reveal><h2 class="serif">From first sip to full house.</h2><p>A friendly, focused process that gets to the heart of your café and turns good ideas into steady momentum.</p></div>
+        <div class="process-grid"><article class="step" data-reveal style="--reveal-delay:0ms"><span class="step-num">01</span><h3>Listen</h3><p>We get to know your café, your regulars, and where you want to go.</p></article><article class="step" data-reveal style="--reveal-delay:100ms"><span class="step-num">02</span><h3>Find your story</h3><p>We shape a clear point of view and a plan that feels like your own.</p></article><article class="step" data-reveal style="--reveal-delay:200ms"><span class="step-num">03</span><h3>Make it real</h3><p>We create the content and campaigns that bring the plan to life.</p></article><article class="step" data-reveal style="--reveal-delay:300ms"><span class="step-num">04</span><h3>Keep growing</h3><p>We learn from what’s working and keep making the next move count.</p></article></div>
+      </div>
+    </section>
+    <section class="cta" id="contact"><div class="wrap" data-reveal><div class="eyebrow">Your next regular is out there</div><h2 class="serif">Let’s make your café someone’s favourite.</h2><p>Tell us what you’re brewing. We’ll bring a few good ideas to the table.</p><a class="pill" href="mailto:you@yourcafe.com?subject=Let%E2%80%99s%20talk%20cafe%20growth">Start a conversation <span class="arrow">↗</span></a></div></section>
+  </main>
+  <footer><div class="wrap footer-row"><a class="footer-brand" href="#home">brew coco</a><span>Good coffee. Good company. Better growth.</span><nav class="footer-links" aria-label="Footer navigation"><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></nav><span>© <span id="year"></span> Brew Coco</span></div></footer>
+  <script>
+    const toggle=document.querySelector('.menu-toggle');
+    const nav=document.querySelector('#navlinks');
+    toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Close menu':'Open menu');toggle.textContent=open?'×':'☰'});
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Open menu');toggle.textContent='☰'}));
+    document.querySelector('#year').textContent=new Date().getFullYear();
+    if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      document.documentElement.classList.add('motion-ready');
+      const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target)}}),{threshold:.14,rootMargin:'0px 0px -5% 0px'});
+      document.querySelectorAll('[data-reveal]').forEach(element=>revealObserver.observe(element));
+    }
+  </script>
+</body>
+</html>
